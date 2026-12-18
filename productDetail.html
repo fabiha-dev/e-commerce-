@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="Description" content="Enter your description here"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+<title>Product Detail</title>
+</head>
+<body>
+<div id="navLinks"></div>
+    <div id="menuBtn"></div>
+   
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-md-6">
+            <img src="https://static.store-cdn.com/files/19643/Images/asus-rog-strix-xg27acmg-gaming-monitor-price-in-pakistan-3-19643-0-011124051943967.jpg" alt="Product Image" class="img-fluid">
+        </div>
+        <div class="col-md-6">
+            <h2>Asus Rog Strix XG27ACMG - 270Hz 2K 1440p WQHD IPS 27" Type-C Gaming Monitor</h2>
+            <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+            </div><br>
+            <h2>Rs. 112,999</h2>
+           <ul>
+  <li>27-inch (2560 x 1440) HDR</li>
+  <li>1ms Response Time (GTG)</li>
+  <li>Extreme Low Motion Blur Sync</li>
+  <li>USB Type-C with DP Alt Mode</li>
+</ul>
+<p>Elevate your gaming experience with the ROG Strix XG27ACMG, meticulously crafted for utility and performance. Immerse yourself in smooth, lifelike visuals boasting a 1440p resolution, 270Hz (OC) refresh rate, and lightning-fast 1ms response time.</p>
+
+
+   <span class="qtyBox">
+   <button onclick="decrease()">-</button>
+   <span id="qty">1</span>
+   <button onclick="increase()">+</button>
+</span>
+            <button class="btn btn-primary">Add to Cart</button>
+        
+            <button class="btn btn-primary w-50" >Buy Now</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<h5>Product Specs</h5>
+<ul class="">
+<li>Display Size: 27-inch (2560 x 1440) WQHD IPS</li>
+<li>Refresh Rate: 270Hz (OC)</li>
+<li>Response Time: 1ms (GTG)</li>
+<li>Connectivity: USB Type-C (DP Alt Mode), DisplayPort, HDMI</li>
+<li>Panel Type: IPS with wide viewing angles</li>
+<li>Panel Type: IPS with wide viewing angles</li></ul>
+ <div id="webFooter"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+
+</body>
+<script>
+  var count = 1;
+  function increase(){
+    count= count + 1;
+    document.getElementById("qty").innerHTML = count;}
+    
+    function decrease(){
+    count= count - 1;
+    document.getElementById("qty").innerHTML = count;
+    
+  }
+    
+</script>
+<script src="script.js"></script>
+</html>
